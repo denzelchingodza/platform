@@ -236,6 +236,20 @@
 
   <div class="entry">
     <div class="entry-header">
+      <span class="entry-title">Startup Recommender</span>
+      <span class="entry-date"><a href="https://github.com/denzelchingodza/ML-Recommendation-engine">GitHub</a></span>
+    </div>
+    <p class="entry-sub">ML recommendation engine with a CI/CD quality gate for models</p>
+    <ul class="cv-list">
+      <li>Recommends startups to investors based on similarity to their prior deals, using cosine similarity and collaborative filtering written in NumPy with gradients and bootstrap confidence intervals by hand, verified against trusted libraries.</li>
+      <li>Built a CI/CD gate that replays each new model against the current champion over four seasons of historical deals; only promotes if the win is statistically proven, the model stays fair to new startups, and every pick is explainable. Blocked 3 candidate models; promoted 1, auto-released as model v2.</li>
+      <li>3x a popularity baseline on NDCG@10 (0.0171 vs 0.0055); verified all 8,280 picks and fixed a concentration bias where 2% of startups were taking 36% of picks (reduced to 0%).</li>
+      <li>190 backend tests (pytest) and 42 frontend tests (Vitest); FastAPI service serves the champion model; TypeScript/Vite demo page shows the model's reasoning step by step.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-header">
       <span class="entry-title">Sentinel AI</span>
       <span class="entry-date"><a href="https://sentinel-kappa-wine.vercel.app">Live</a> &nbsp; <a href="https://github.com/denzelchingodza/Sentinel">GitHub</a></span>
     </div>
@@ -295,8 +309,8 @@
       <td>AWS (Lambda, EventBridge, DynamoDB, SES, Cognito, SQS, API Gateway), Terraform, Docker, GitHub Actions, Vercel</td>
     </tr>
     <tr>
-      <td>AI</td>
-      <td>RAG, pgvector, LLM fine-tuning (QLoRA), LLM evaluation, OpenAI API, Hugging Face, LangChain</td>
+      <td>AI / ML</td>
+      <td>RAG, pgvector, LLM fine-tuning (QLoRA), LLM evaluation, collaborative filtering, cosine similarity, bootstrap confidence intervals, NDCG, OpenAI API, Hugging Face, LangChain</td>
     </tr>
     <tr>
       <td>Practices</td>

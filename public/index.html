@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Denzel Chingodza | Software Engineer</title>
-  <meta name="description" content="Software engineer in Cape Town building backend, cloud and applied AI systems. Software Engineering Fellow at Funema. Projects: Sentinel AI, Muzezuru, ChunkDoc." />
+  <meta name="description" content="Software engineer in Cape Town building backend, cloud and applied AI systems. Software Engineering Fellow at Funema. Projects: Startup Recommender, Sentinel AI, Muzezuru, ChunkDoc." />
   <meta name="author" content="Denzel Chingodza" />
   <meta name="keywords" content="Denzel Chingodza, Software Engineering, Eduvos, Cape Town, backend engineer, AI engineer, Sentinel AI, Muzezuru, Shona AI, QLoRA, LLM fine-tuning, South Africa, Python, AWS, Terraform" />
   <link rel="canonical" href="https://www.denzelchingodza.com/" />
@@ -934,6 +934,15 @@
     [data-theme="dark"] .work-card-btn { background: #dddbd2; color: #0d0e12; }
     [data-theme="dark"] .work-card-btn--ghost { background: transparent; color: #54545e; border-color: #22232e; }
     [data-theme="dark"] .work-tag { color: #54545e; background: rgba(255,255,255,0.04); border-color: #22232e; }
+    /* featured card */
+    .work-card--featured { border-left: 3px solid var(--text); padding-left: 21px; }
+    [data-theme="dark"] .work-card--featured { border-left-color: #c8c6be; }
+    .work-card-badge { font-family: var(--ui); font-size: 9px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); border: 1px solid var(--border); border-radius: 4px; padding: 2px 8px; flex-shrink: 0; align-self: center; }
+    .work-card-metrics { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .work-card-metric { font-family: var(--ui); font-size: 11px; color: var(--sub); background: rgba(106,106,114,0.06); border: 1px solid rgba(106,106,114,0.14); border-radius: 5px; padding: 6px 11px; line-height: 1.45; }
+    .work-card-metric strong { display: block; font-size: 13px; font-weight: 600; color: var(--text); margin-bottom: 1px; }
+    [data-theme="dark"] .work-card-metric { background: rgba(255,255,255,0.03); border-color: #22232e; }
+    [data-theme="dark"] .work-card-metric strong { color: #dddbd2; }
     @media (max-width: 600px) {
       .work-card { padding: 18px 16px 16px; }
       .work-card-name { font-size: 15px; }
@@ -2288,10 +2297,33 @@
     <p class="section-label fade">Work</p>
     <div class="work-grid">
 
-      <!-- 01 Sentinel AI -->
-      <div class="work-card fade">
+      <!-- 01 Startup Recommender (featured) -->
+      <div class="work-card work-card--featured fade">
         <div class="work-card-header">
           <span class="work-card-num">01</span>
+          <h3 class="work-card-name">Startup Recommender</h3>
+          <div class="work-card-btns">
+            <span class="work-card-badge">Featured</span>
+            <a href="https://github.com/denzelchingodza/ML-Recommendation-engine" target="_blank" rel="noopener" class="work-card-btn work-card-btn--ghost">GitHub</a>
+          </div>
+        </div>
+        <p class="work-card-what">Pick an investor and this tool suggests new startups that look like the ones they've backed before. Every suggestion shows its reasoning, checkable against what the investor actually did next.</p>
+        <p class="work-card-result">The part I'm most proud of is the pipeline around the model. Every new version replays against the current champion across four seasons of real deals. It only ships if the win is statistically proven, the model stays fair to new startups, and it can explain every pick. Three candidate models were blocked. One real improvement got through and shipped automatically as model v2.</p>
+        <div class="work-card-metrics">
+          <div class="work-card-metric"><strong>3x popularity baseline</strong>NDCG@10: 0.0171 vs 0.0055</div>
+          <div class="work-card-metric"><strong>8,280 picks verified</strong>Bias: 2% of startups took 36% of picks &mdash; fixed to 0%</div>
+          <div class="work-card-metric"><strong>3 blocked, 1 promoted</strong>Quality gate results</div>
+          <div class="work-card-metric"><strong>190 + 42 tests</strong>Backend (pytest) + frontend (Vitest)</div>
+        </div>
+        <div class="work-tags">
+          <span class="work-tag">Python</span><span class="work-tag">NumPy</span><span class="work-tag">FastAPI</span><span class="work-tag">TypeScript</span><span class="work-tag">GitHub Actions</span><span class="work-tag">pytest</span><span class="work-tag">Vitest</span>
+        </div>
+      </div>
+
+      <!-- 02 Sentinel AI -->
+      <div class="work-card fade">
+        <div class="work-card-header">
+          <span class="work-card-num">02</span>
           <h3 class="work-card-name">Sentinel AI</h3>
           <div class="work-card-btns">
             <a href="https://sentinel-kappa-wine.vercel.app" target="_blank" rel="noopener" class="work-card-btn">Live ↗</a>
@@ -2305,10 +2337,10 @@
         </div>
       </div>
 
-      <!-- 02 Muzezuru -->
+      <!-- 03 Muzezuru -->
       <div class="work-card fade">
         <div class="work-card-header">
-          <span class="work-card-num">02</span>
+          <span class="work-card-num">03</span>
           <h3 class="work-card-name">Muzezuru</h3>
           <div class="work-card-btns">
             <a href="https://muzezuru.vercel.app" target="_blank" rel="noopener" class="work-card-btn">Live ↗</a>
@@ -2322,10 +2354,10 @@
         </div>
       </div>
 
-      <!-- 03 ChunkDoc -->
+      <!-- 04 ChunkDoc -->
       <div class="work-card fade">
         <div class="work-card-header">
-          <span class="work-card-num">03</span>
+          <span class="work-card-num">04</span>
           <h3 class="work-card-name">ChunkDoc</h3>
           <div class="work-card-btns">
             <a href="https://doc-analyzer-as5k.vercel.app" target="_blank" rel="noopener" class="work-card-btn">Live ↗</a>
@@ -2339,10 +2371,10 @@
         </div>
       </div>
 
-      <!-- 04 AI Intelligence Layer -->
+      <!-- 05 AI Intelligence Layer -->
       <div class="work-card fade">
         <div class="work-card-header">
-          <span class="work-card-num">04</span>
+          <span class="work-card-num">05</span>
           <h3 class="work-card-name">AI Intelligence Layer</h3>
           <div class="work-card-btns">
             <a href="https://github.com/denzelchingodza/ai-intelligence-layer" target="_blank" rel="noopener" class="work-card-btn work-card-btn--ghost">GitHub</a>
@@ -2355,10 +2387,10 @@
         </div>
       </div>
 
-      <!-- 05 SaaS Metrics DB -->
+      <!-- 06 SaaS Metrics DB -->
       <div class="work-card fade">
         <div class="work-card-header">
-          <span class="work-card-num">05</span>
+          <span class="work-card-num">06</span>
           <h3 class="work-card-name">SaaS Metrics DB</h3>
           <div class="work-card-btns">
             <a href="https://saas-metric-db.onrender.com" target="_blank" rel="noopener" class="work-card-btn">Live ↗</a>
@@ -2926,7 +2958,15 @@ window.addEventListener('scroll', () => {
 /* ORBITAL PROJECT SYSTEM */
 const PROJECTS = [
   {
-    num: '01', name: 'Sentinel AI',
+    num: '01', name: 'Startup Recommender',
+    desc: 'Pick an investor and this tool suggests new startups that look like the ones they\'ve backed before. Every pick comes with a reason. The core is the CI/CD gate around the model: a pull request replays each candidate against the current champion over four seasons of real deals. Only ships if the win is statistically proven, the model stays fair to new startups, and it can explain every pick. Three models were blocked. One real improvement got through and shipped as model v2 automatically. 3x the popularity baseline on NDCG@10 (0.0171 vs 0.0055). All 8,280 picks verified; fixed a bias where 2% of startups took 36% of picks.',
+    stack: ['Python', 'NumPy', 'pandas', 'FastAPI', 'TypeScript', 'GitHub Actions', 'pytest', 'Vitest'],
+    live: null,
+    gh:   'https://github.com/denzelchingodza/ML-Recommendation-engine',
+    color: '#2a5f42',
+  },
+  {
+    num: '02', name: 'Sentinel AI',
     desc: 'Serverless URL monitoring with an AI incident digest, built entirely on AWS. EventBridge fires a Lambda every 60 seconds; no server runs between checks. Lambda hits each URL, records status and response time to DynamoDB, and triggers SES alerts on downtime and recovery. The AI layer queries the last 7 days of monitoring data, computes per-monitor downtime summaries, and sends a structured prompt to a language model that returns a plain-English digest: what failed, for how long, and what needs attention. Auth runs through Cognito. An SQS dead-letter queue catches Lambda failures so no check is silently dropped. Every AWS resource is provisioned in Terraform: reproducible from one command, version-controlled alongside the code.',
     stack: ['Next.js', 'AWS Lambda', 'DynamoDB', 'EventBridge', 'SES', 'Cognito', 'API Gateway', 'SQS', 'Terraform', 'OpenRouter', 'Mistral 7B'],
     live: 'https://sentinel-kappa-wine.vercel.app',
@@ -2935,7 +2975,7 @@ const PROJECTS = [
     comingSoon: 'Anomaly detection that flags degradation before a URL goes fully down. Smart alerting that learns which failures are noise and which ones matter.',
   },
   {
-    num: '02', name: 'Muzezuru',
+    num: '03', name: 'Muzezuru',
     desc: 'A Shona-language conversational AI fine-tuned from BLOOMZ-3B using QLoRA, built entirely on free tier compute: Google Colab, Kaggle notebooks, and Hugging Face ZeroGPU. Shona is one of Zimbabwe\'s main languages and severely underrepresented in mainstream AI training data, which is why this project exists. Discovered and fixed an 84% data contamination issue in the primary training dataset before retraining on the cleaned version. Built a custom 15-prompt evaluation scorecard across 7 categories since no standard Shona benchmark exists. Ships with a Next.js chat frontend deployed on Vercel. Active development: the pipeline is proven end-to-end, the next phase focuses on factual precision using curated Zimbabwean data.',
     stack: ['Python', 'BLOOMZ-3B', 'QLoRA', 'PEFT', 'bitsandbytes', 'Hugging Face', 'Next.js'],
     live: 'https://muzezuru.vercel.app',
@@ -2943,7 +2983,7 @@ const PROJECTS = [
     color: '#006400',
   },
   {
-    num: '03', name: 'ChunkDoc',
+    num: '04', name: 'ChunkDoc',
     desc: 'RAG-powered document Q&A built for medical students at Stellenbosch University\'s Tygerberg campus. Upload a PDF or DOCX, ask a question in plain English, get a grounded answer with the exact page number it came from. Built after interviewing students who were spending 45 minutes finding a single clinical criterion in a 200-page guideline.',
     stack: ['FastAPI', 'Next.js', 'pgvector', 'PostgreSQL', 'OpenAI'],
     live: 'https://doc-analyzer-as5k.vercel.app',
@@ -2951,7 +2991,7 @@ const PROJECTS = [
     color: '#591030',
   },
   {
-    num: '04', name: 'SaaS Metrics DB',
+    num: '05', name: 'SaaS Metrics DB',
     desc: 'Built to understand the cross-section of business and software: specifically, where financial metrics live in the database. Models the full subscription lifecycle of a SaaS company: MRR, ARR, churn, LTV, ARPU, NRR, cohort retention, and MRR movement, all calculated in PostgreSQL against 100 seeded customers across Basic, Pro, and Business plans. FastAPI serves the data through six clean endpoints. A live dashboard with animated counters, a retention heatmap, and clickable detail modals sits on top. Deployed on Render with Docker.',
     stack: ['PostgreSQL', 'FastAPI', 'asyncpg', 'Python', 'Docker', 'pytest'],
     live: 'https://saas-metric-db.onrender.com',
@@ -2959,7 +2999,7 @@ const PROJECTS = [
     color: '#2563eb',
   },
   {
-    num: '05', name: 'AI Intelligence Layer',
+    num: '06', name: 'AI Intelligence Layer',
     desc: 'A natural language interface sitting on top of my own projects. You ask a plain English question "what skills are trending for backend devs?" or "what\'s in this clinical guideline?" and GPT-4o-mini routes it to the right service, StackScope or ChunkDoc, and returns the answer. One query endpoint to rule them all.',
     stack: ['FastAPI', 'OpenAI', 'Python', 'Render', 'Vercel'],
     live: 'https://ai-intelligence-layer.vercel.app',
@@ -2967,7 +3007,7 @@ const PROJECTS = [
     color: '#8B5E3C',
   },
   {
-    num: '06', name: 'StackScope',
+    num: '07', name: 'StackScope',
     desc: 'Job market intelligence for SA developers. Scrapes live job postings, extracts skill frequency across the corpus, tracks what\'s trending, and scores your stack against the market using TF-IDF vectorization and cosine similarity.',
     stack: ['Python', 'Flask', 'scikit-learn', 'SQLite', 'Docker', 'Vercel'],
     live: 'https://stack-scope-eight.vercel.app',
@@ -2975,7 +3015,7 @@ const PROJECTS = [
     color: '#3a6ea5',
   },
   {
-    num: '07', name: 'MSG',
+    num: '08', name: 'MSG',
     desc: 'Full stack shrine to the New York Knicks, your 2026 NBA Champions. Fact Roulette, the Rage Bait Machine, The Gauntlet, Trash Talk Generator, The Faith, and Championship 26. Pure, medically concerning fandom. Bing bong.',
     stack: ['Next.js', 'FastAPI'],
     live: 'https://msg-coral.vercel.app',
@@ -2986,12 +3026,13 @@ const PROJECTS = [
 
 const ORBIT_BASE = [
   { rxB: 72,  ryB: 27,  period: 22000,  phase: Math.PI * 0.5  },
-  { rxB: 114, ryB: 43,  period: 36000,  phase: Math.PI * 1.3  },
-  { rxB: 156, ryB: 58,  period: 52000,  phase: Math.PI * 0.9  },
-  { rxB: 198, ryB: 74,  period: 70000,  phase: Math.PI * 1.7  },
-  { rxB: 240, ryB: 89,  period: 90000,  phase: Math.PI * 0.2  },
-  { rxB: 282, ryB: 104, period: 112000, phase: Math.PI * 1.1  },
-  { rxB: 324, ryB: 120, period: 136000, phase: Math.PI * 0.7  },
+  { rxB: 110, ryB: 41,  period: 34000,  phase: Math.PI * 1.3  },
+  { rxB: 148, ryB: 55,  period: 48000,  phase: Math.PI * 0.9  },
+  { rxB: 186, ryB: 69,  period: 64000,  phase: Math.PI * 1.7  },
+  { rxB: 224, ryB: 83,  period: 82000,  phase: Math.PI * 0.2  },
+  { rxB: 262, ryB: 97,  period: 102000, phase: Math.PI * 1.1  },
+  { rxB: 300, ryB: 111, period: 124000, phase: Math.PI * 0.7  },
+  { rxB: 338, ryB: 125, period: 148000, phase: Math.PI * 0.4  },
 ];
 
 const oc   = document.getElementById('orbital');
@@ -4139,6 +4180,12 @@ function showToast(msg, type = 'success') {
       ]
     },
     {
+      tags: 'startup recommender ml machine learning recommendation engine investor venture capital cicd ci cd pipeline model quality gate ndcg cosine similarity numpy pandas github actions pytest vitest bootstrap confidence intervals champion promoted blocked bias fairness explainability',
+      r: [
+        "Startup Recommender. Pick an investor and it suggests new startups that look like the ones they've backed before. Every pick comes with a reason, and you can check it against what the investor actually did next. The part that matters most is the CI/CD pipeline around the model: a pull request replays the candidate against the current champion over four seasons of real deals. It only ships if the win is statistically proven, the model stays fair to new startups, and it can explain every pick. The gate blocked three models that looked better on paper. One real improvement got through and shipped automatically as model v2. 3x the popularity baseline on NDCG@10 (0.0171 vs 0.0055). All 8,280 picks verified; found and fixed a bias where 2% of startups took 36% of picks (now 0%). 190 backend tests, 42 frontend tests. GitHub only for now.",
+      ]
+    },
+    {
       tags: 'sentinel uptime monitoring serverless aws terraform lambda eventbridge dynamodb ses sqs cognito incident alert',
       r: [
         "Sentinel AI. Serverless uptime monitoring with an AI incident digest. EventBridge fires a Lambda every 60 seconds — no server sits idle between checks. DynamoDB stores state. SES sends alerts. SQS dead-letter queue means no check is silently dropped. The AI layer reads 7 days of data and returns a plain-English summary of what failed and for how long. Everything is in Terraform: reproducible from one command. It's live.",
@@ -4334,7 +4381,7 @@ function showToast(msg, type = 'success') {
     {
       tags: 'project built made shipped all list',
       r: [
-        "Sentinel AI (serverless monitoring on AWS), Muzezuru (Shona language model), ChunkDoc (RAG for medical students), SaaS Metrics DB (subscription analytics), AI Intelligence Layer (LLM routing), StackScope (SA job market intelligence), MSG (Knicks shrine — yes, really). All in the Work section.",
+        "Startup Recommender (ML recommendation engine with a CI/CD quality gate for models), Sentinel AI (serverless monitoring on AWS), Muzezuru (Shona language model), ChunkDoc (RAG for medical students), SaaS Metrics DB (subscription analytics), AI Intelligence Layer (LLM routing), StackScope (SA job market intelligence), MSG (Knicks shrine). All in the Work section.",
       ]
     },
   ];
